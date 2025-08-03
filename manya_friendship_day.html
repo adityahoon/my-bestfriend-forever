@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Friendship Day Manya 🎂</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #ffc0cb;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      overflow: hidden;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2.5rem;
+      color: #d63384;
+    }
+    p {
+      font-size: 1.2rem;
+      color: #6f1d1b;
+      margin: 20px;
+    }
+    #cake {
+      width: 200px;
+      height: 200px;
+      background-image: url('https://i.imgur.com/WpXQdKC.png');
+      background-size: cover;
+      cursor: pointer;
+      margin-top: 30px;
+    }
+    #message {
+      display: none;
+      margin-top: 30px;
+      color: #880e4f;
+      font-size: 1.4rem;
+      max-width: 600px;
+      animation: fadeIn 2s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    audio {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <audio autoplay loop>
+    <source src="https://aac.saavncdn.com/047/2b9cd6a1e4801bba6db28e1b6b7a2258_96.mp4" type="audio/mp4">
+  </audio>
+
+  <h1>Hey Manya 💖</h1>
+  <p>Tap the cake below to cut it and see your surprise 🎂</p>
+
+  <div id="cake"></div>
+
+  <div id="message">
+    <p>
+      Happy Friendship Day, my love 💫<br><br>
+      Before you became the one I craved for…<br>
+      you were the first hand I held in silence.<br>
+      You are not just my girlfriend, Manya — you’re my safe place, my secret smile, my chaos and calm, my first friend and forever flame.<br><br>
+      Thank you for being the kind of love that began in friendship and bloomed into something more breathtaking than words.<br>
+      Here’s to cutting cakes together — in pixels and in person — always with hearts full and fingers interlocked.<br><br>
+      Yours, forever and foolishly in love. ❤️
+    </p>
+  </div>
+
+  <script>
+    document.getElementById("cake").addEventListener("click", function () {
+      document.getElementById("cake").style.display = "none";
+      document.getElementById("message").style.display = "block";
+    });
+  </script>
+</body>
+</html>
